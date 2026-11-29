@@ -19,6 +19,7 @@ __pycache__/
 .DS_Store
 Thumbs.db
 tmp_*.py
+.venv/
 
 # catch-all: any hidden directory
 .*/
